@@ -9,6 +9,8 @@ translated into HOL Light with Claude Code using Claude Opus 5.5, of the main re
 
 Catalan's constant is G = 1 − 1/3² + 1/5² − 1/7² + ⋯ = Σ_{j≥0} (−1)^j / (2j+1)².
 
+<a href="https://hol-light.github.io/benchmark-results/"><img src="https://img.shields.io/badge/hol%20light%20benchmark-8A2BE2" alt="Proofs are continuously checked by HOL Light Benchmarks" /></a>
+
 ## Main theorem
 
 [`src/catalan_main.ml`](src/catalan_main.ml) proves:
